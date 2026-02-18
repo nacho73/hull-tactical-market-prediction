@@ -1,0 +1,6 @@
+numpy
+pandas
+polars
+lightgbm
+catboost
+kaggle-evaluation
